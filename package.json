@@ -23,7 +23,7 @@
     },
     "dependencies": {
         "@sinclair/typebox": "^0.34.52",
-        "@tak-ps/etl": "^11.3.1",
+        "@tak-ps/etl": "^11.5.1",
         "@turf/length": "^7.4.0",
         "@turf/line-slice-along": "^7.4.0"
     }
